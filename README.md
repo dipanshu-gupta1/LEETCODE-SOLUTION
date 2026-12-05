@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/0033-search-in-rotated-sorted-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0977-squares-of-a-sorted-array](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/0977-squares-of-a-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/1352-product-of-the-last-k-numbers) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/0141-linked-list-cycle) |
 | [0234-palindrome-linked-list](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/0876-middle-of-the-linked-list) |
+| [0977-squares-of-a-sorted-array](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Hash Table
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0977-squares-of-a-sorted-array](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/0977-squares-of-a-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/2567-minimum-score-by-changing-two-elements) |

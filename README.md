@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/0412-fizz-buzz) |
 | [1202-smallest-string-with-swaps](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/1202-smallest-string-with-swaps) |
+| [1844-replace-all-digits-with-characters](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/dipanshu-gupta1/LEETCODE-SOLUTION/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
